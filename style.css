@@ -1,0 +1,10 @@
+.board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+button.cell {
+  height: 60px;
+  font-size: 24px;
+}
