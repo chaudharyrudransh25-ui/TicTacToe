@@ -1,8 +1,6 @@
 .board {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
 }
 button.cell {
   height: 60px;
